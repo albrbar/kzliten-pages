@@ -1,32 +1,316 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0E1A2B" />
-    <title>الكوارغلية – ليبيا | جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار</title>
-    <meta
-      name="description"
-      content="أرشيف توثيقي لتاريخ قبيلة الكراغلة في ليبيا خلال العهد العثماني (1551–1911) وما بعده، يضم شجرة العائلات، الخط الزمني التاريخي، المعالم العثمانية، وصفحات المدن. جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار."
-    />
-    <meta property="og:title" content="الكوارغلية – ليبيا | جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار" />
-    <meta
-      property="og:description"
-      content="أرشيف توثيقي لتاريخ قبيلة الكراغلة في ليبيا خلال العهد العثماني (1551–1911) وما بعده. جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <script type="module" crossorigin src="./assets/index-CwieB5wh.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DIqxJjwY.css">
-  </head>
-  <body class="bg-[#F6F1E7] text-[#0E1A2B] antialiased selection:bg-[#C9A24A]/30 selection:text-[#0E1A2B]">
-    <div id="root"></div>
-  </body>
-</html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0f1a24" />
+<meta name="description" content="موسوعة الكوارغلية في ليبيا: الأنساب والعائلات، المدن والمعالم، الخط الزمني، مكتبة المصادر والوثائق. مؤسسة قمت للتنمية والثقافة والتطوير." />
+<title>الكوارغلية – ليبيا | مؤسسة قمت للتنمية والثقافة والتطوير</title>
+<style>
+  :root{
+    --ink:#0f1a24;
+    --ink-2:#16242f;
+    --gold:#c9a24a;
+    --gold-soft:#e3c88a;
+    --ivory:#f7f3ea;
+    --ivory-2:#fffdf8;
+    --line:#e2d9c6;
+    --text:#22303a;
+    --muted:#6b7a86;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(15,26,36,.06),0 8px 24px rgba(15,26,36,.07);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--text);
+    font-family:"Segoe UI","Noto Naskh Arabic","Traditional Arabic",Tahoma,Arial,sans-serif;
+    line-height:1.85;
+    font-size:17px;
+  }
+  img{max-width:100%}
+  a{color:inherit}
+  .wrap{width:min(1080px,92vw);margin-inline:auto}
 
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:linear-gradient(180deg,var(--ink) 0%,var(--ink-2) 100%);
+    color:var(--ivory);
+    border-bottom:2px solid var(--gold);
+  }
+  .bar{display:flex;align-items:center;gap:12px;padding:10px 0}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:1;min-width:0}
+  .emblem{
+    width:40px;height:40px;flex:0 0 40px;border-radius:50%;
+    display:grid;place-items:center;
+    background:radial-gradient(circle at 30% 25%,#fff6dd,#c9a24a 60%,#8d6a22);
+    color:#231a06;font-weight:700;font-size:15px;
+    box-shadow:0 0 0 2px rgba(201,162,74,.35);
+  }
+  .brand b{display:block;font-size:15px;letter-spacing:.2px;line-height:1.35}
+  .brand span{display:block;font-size:11.5px;color:#b9c5cf;line-height:1.3}
+  .burger{
+    width:42px;height:42px;border:1px solid rgba(201,162,74,.5);
+    background:transparent;border-radius:12px;color:var(--gold-soft);
+    font-size:20px;cursor:pointer;line-height:1;
+  }
+  nav.site{display:none;border-top:1px solid rgba(255,255,255,.08)}
+  nav.site.open{display:block}
+  nav.site ul{list-style:none;margin:0;padding:6px 0 12px;display:flex;flex-wrap:wrap;gap:4px}
+  nav.site a{
+    display:block;padding:8px 12px;border-radius:10px;text-decoration:none;
+    font-size:14px;color:#d8e0e7;
+  }
+  nav.site a:hover,nav.site a:focus{background:rgba(201,162,74,.16);color:var(--gold-soft)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(1200px 380px at 85% -10%,rgba(201,162,74,.18),transparent 60%),
+      linear-gradient(180deg,var(--ink) 0%,#132029 70%,#0f1a24 100%);
+    color:var(--ivory);
+    padding:44px 0 52px;
+    border-bottom:1px solid #0a1219;
+    position:relative;overflow:hidden;
+  }
+  .hero:after{
+    content:"";position:absolute;inset:auto -10% -60% -10%;height:220px;
+    background:radial-gradient(closest-side,rgba(201,162,74,.12),transparent);
+  }
+  .kicker{
+    display:inline-block;font-size:12.5px;letter-spacing:1px;
+    color:var(--gold-soft);border:1px solid rgba(201,162,74,.45);
+    border-radius:999px;padding:4px 14px;margin-bottom:16px;
+  }
+  .hero h1{
+    margin:0 0 10px;font-size:clamp(26px,7vw,44px);line-height:1.35;
+    font-weight:700;letter-spacing:.2px;
+  }
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero p{margin:0;max-width:60ch;color:#ccd6de;font-size:16px}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;position:relative;z-index:1}
+  .btn{
+    display:inline-block;text-decoration:none;padding:12px 22px;border-radius:12px;
+    font-size:15px;font-weight:600;border:1px solid transparent;
+  }
+  .btn.gold{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#241a05}
+  .btn.ghost{border-color:rgba(201,162,74,.6);color:var(--gold-soft)}
+
+  /* ---------- Sections ---------- */
+  main{padding:36px 0 10px}
+  section[id]{scroll-margin-top:74px;margin-bottom:44px}
+  h2{
+    font-size:clamp(20px,4.6vw,26px);margin:0 0 4px;line-height:1.4;
+    display:flex;align-items:center;gap:10px;
+  }
+  h2:before{content:"";width:4px;height:24px;border-radius:4px;background:linear-gradient(var(--gold-soft),var(--gold))}
+  .lead{color:var(--muted);margin:0 0 20px;font-size:15.5px}
+
+  .note{
+    background:var(--ivory-2);border:1px solid var(--line);border-inline-start:4px solid var(--gold);
+    border-radius:12px;padding:14px 16px;margin:0 0 26px;font-size:15px;
+    box-shadow:var(--shadow);
+  }
+  .note b{color:var(--ink)}
+
+  .search{
+    display:flex;align-items:center;gap:10px;background:var(--ivory-2);
+    border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 18px;
+    box-shadow:var(--shadow);
+  }
+  .search input{
+    flex:1;border:0;outline:0;background:transparent;font:inherit;color:var(--text);
+    font-size:15.5px;padding:4px 0;
+  }
+  .search span{color:var(--muted);font-size:16px}
+
+  .grid{display:grid;gap:14px;grid-template-columns:1fr}
+  .card{
+    background:var(--ivory-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 18px 16px;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease;
+  }
+  .card:hover{transform:translateY(-2px);border-color:var(--gold)}
+  .card .t{display:flex;align-items:center;gap:9px;margin:0 0 6px;font-size:17px;font-weight:700;color:var(--ink)}
+  .card .t i{
+    width:26px;height:26px;flex:0 0 26px;border-radius:8px;display:grid;place-items:center;
+    background:rgba(201,162,74,.15);color:#8d6a22;font-style:normal;font-size:14px;
+  }
+  .card p{margin:0;font-size:15px;color:#48565f}
+  .tag{
+    display:inline-block;margin-top:10px;font-size:12px;color:#8d6a22;
+    background:rgba(201,162,74,.12);border-radius:999px;padding:2px 10px;
+  }
+  .empty{display:none;color:var(--muted);font-size:15px;padding:8px 2px}
+
+  ul.facts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  ul.facts li{
+    background:var(--ivory-2);border:1px solid var(--line);border-radius:12px;
+    padding:10px 14px;font-size:15px;display:flex;gap:10px;
+  }
+  ul.facts li:before{content:"◆";color:var(--gold);font-size:11px;line-height:2}
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    background:var(--ink);color:#c3ceda;border-top:2px solid var(--gold);
+    padding:28px 0 34px;margin-top:20px;font-size:14px;
+  }
+  footer.site strong{color:var(--gold-soft);display:block;margin-bottom:6px;font-size:15px}
+  footer.site p{margin:0 0 6px}
+  .foot-bottom{
+    margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08);
+    font-size:12.5px;color:#93a2ae;display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;
+  }
+
+  :focus-visible{outline:3px solid #8d6a22;outline-offset:4px}
+  .search:focus-within{outline:2px solid #8d6a22}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+  @media (min-width:640px){
+    .grid{grid-template-columns:1fr 1fr}
+  }
+  @media (min-width:900px){
+    .burger{display:none}
+    nav.site{display:block;border-top:0}
+    nav.site ul{padding:0 0 10px}
+    .hero{padding:64px 0 72px}
+    .grid{grid-template-columns:1fr 1fr 1fr}
+    ul.facts{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#top">
+        <span class="emblem">ق</span>
+        <span>
+          <b>موسوعة الكوارغلية – ليبيا</b>
+          <span>مؤسسة قمت للتنمية والثقافة والتطوير</span>
+        </span>
+      </a>
+      <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+    <nav class="site" id="nav">
+      <ul>
+        <li><a href="#about">عن الموسوعة</a></li>
+        <li><a href="#parts">أقسام الموسوعة</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="kicker">مشروع توثيق تاريخي وثقافي</span>
+    <h1>موسوعة الكوارغلية <em>في ليبيا</em></h1>
+    <p>مشروع من مؤسسة قمت للتنمية والثقافة والتطوير، يُعنى بتاريخ الكراغلة في ليبيا وذاكرتهم العائلية والعمرانية.</p>
+    <div class="cta">
+      <a class="btn gold" href="#parts">تعرّف على الأقسام</a>
+      <a class="btn ghost" href="#about">عن الموسوعة</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>عن الموسوعة</h2>
+    <p class="lead">موسوعة تاريخية وثقافية مخصصة للكراغلة في ليبيا: العائلات والأنساب، المدن والمعالم، الخط الزمني، والمصادر والوثائق.</p>
+    <div class="note">
+      <b>النسخة التأسيسية:</b> تعرض هذه الصفحة أقسام المشروع، ولا تتضمن السجلات أو الوثائق بعد.
+    </div>
+  </section>
+
+  <section id="parts">
+    <h2>أقسام الموسوعة</h2>
+    <p class="lead">أربعة أقسام تنظّم مواد الموسوعة. يمكنك تصفية عناوينها أدناه.</p>
+
+    <div class="search">
+      <span aria-hidden="true">⌕</span>
+      <input id="q" type="search" placeholder="ابحث في أسماء الأقسام…" aria-label="ابحث في أسماء الأقسام" />
+    </div>
+
+    <div class="grid" id="cards">
+      <article class="card">
+        <h3 class="t"><i>١</i> شجرة العائلات والأنساب</h3>
+        <p>الفروع العائلية وتفرعاتها، بعلاقاتها ومعرّفاتها كما هي في مصدرها، دون إعادة بناء أو تغيير في الأسماء.</p>
+        <span class="tag">غير متاح بعد</span>
+      </article>
+      <article class="card">
+        <h3 class="t"><i>٢</i> المدن والمعالم</h3>
+        <p>المدن والقرى المرتبطة بالكراغلة، وما فيها من معالم ومواقع عمرانية ودينية موثّقة.</p>
+        <span class="tag">غير متاح بعد</span>
+      </article>
+      <article class="card">
+        <h3 class="t"><i>٣</i> الخط الزمني</h3>
+        <p>تسلسل الوقائع والأحداث في سياقها الزمني، مع الإحالة إلى مصدر كل واقعة.</p>
+        <span class="tag">غير متاح بعد</span>
+      </article>
+      <article class="card">
+        <h3 class="t"><i>٤</i> مكتبة المصادر والوثائق</h3>
+        <p>الكتب والمقالات والوثائق والصور التاريخية، مرتبة بحسب نوع المادة ومصدرها.</p>
+        <span class="tag">غير متاح بعد</span>
+      </article>
+    </div>
+    <p class="empty" id="empty" aria-live="polite">لا يوجد قسم يطابق ما كتبت. جرّب كلمة أخرى مثل «الأنساب» أو «المصادر».</p>
+  </section>
+
+
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <strong>مؤسسة قمت للتنمية والثقافة والتطوير</strong>
+    <p>موسوعة الكوارغلية – ليبيا</p>
+    <p>جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* قائمة الهاتف */
+  var burger = document.getElementById("burger");
+  var nav = document.getElementById("nav");
+  burger.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "إغلاق القائمة" : "فتح القائمة");
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      nav.classList.remove("open");
+      burger.setAttribute("aria-expanded", "false");
+      burger.setAttribute("aria-label", "فتح القائمة");
+    }
+  });
+
+  /* تصفية الأقسام */
+  var q = document.getElementById("q");
+  var cards = Array.prototype.slice.call(
+    document.querySelectorAll("#cards .card")
+  );
+  var empty = document.getElementById("empty");
+
+  q.addEventListener("input", function () {
+    var term = q.value.trim();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var hit = !term || card.querySelector("h3").textContent.indexOf(term) !== -1;
+      card.style.display = hit ? "" : "none";
+      if (hit) shown++;
+    });
+    empty.style.display = shown ? "none" : "block";
+  });
+
+})();
+</script>
+</body>
+</html>
